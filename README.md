@@ -59,6 +59,6 @@ Muestra la respuesta 403 del target: sirve para identificar la petición que lue
 
 ![Bypass encontrado desde request de Burp](screenshots/bypass-burp.png)
 
-## Nota
+## Estrellas
 
-Usar solo en entornos autorizados.
+![Evolución de estrellas del repo](stars.svg)
