@@ -37,6 +37,14 @@ cat request.txt | bash waffler.sh -r -
 
 ## Demo
 
+### Request capturada en Burp
+
+![Request capturada en Burp](screenshots/burp-request.png)
+
+### Edición del request en nano
+
+![Edición del request en nano](screenshots/request-nano.png)
+
 ### Escaneo desde request de Burp
 
 ![Escaneo desde request de Burp](screenshots/scan-burp.png)
@@ -45,17 +53,9 @@ cat request.txt | bash waffler.sh -r -
 
 ![Bypass encontrado desde request de Burp](screenshots/bypass-burp.png)
 
-### Escaneo desde URL
+### Respuesta 403 (bloqueo del WAF)
 
-![Escaneo desde URL](screenshots/scan-url.png)
-
-### Bypass desde URL
-
-![Bypass desde URL](screenshots/bypass-url.png)
-
-### Ayuda
-
-![Ayuda](screenshots/help.png)
+![Respuesta 403 (bloqueo del WAF)](screenshots/forbidden.png)
 
 ## Nota
 
