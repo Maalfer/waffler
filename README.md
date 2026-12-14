@@ -1,22 +1,30 @@
 # waffler
 
-Herramienta en Bash para probar bypasses de WAF a partir de una URL o una request raw de Burp.
+Herramienta en Bash para detectar y probar bypasses de WAF a partir de una URL o de una request raw de Burp Suite.
 
 ## Uso
 
-Con una URL:
+### Probar una URL
 
 ```bash
 bash waffler.sh -u "http://target/page.php?id=1' OR 1=1-- -"
 ```
 
-Con una request raw de Burp:
+### Probar una request de Burp Suite
+
+Guarda la request en un archivo (`request.txt`) y ejecútala con `-r`:
 
 ```bash
 bash waffler.sh -r request.txt
 ```
 
-## Opciones básicas
+También puedes pasarla por stdin:
+
+```bash
+cat request.txt | bash waffler.sh -r -
+```
+
+## Opciones
 
 - `-u URL` URL completa con el payload
 - `-r FILE` request raw de Burp (`-` para stdin)
@@ -26,6 +34,28 @@ bash waffler.sh -r request.txt
 - `-x http://127.0.0.1:8080` proxy
 - `-m N` límite de payloads
 - `-v` modo verbose
+
+## Demo
+
+### Ayuda
+
+![Ayuda](screenshots/01-help.png)
+
+### Escaneo desde URL
+
+![Escaneo desde URL](screenshots/02-scan-url.png)
+
+### Bypass encontrado
+
+![Bypass encontrado](screenshots/03-bypass.png)
+
+### Escaneo desde request de Burp
+
+![Escaneo desde request de Burp](screenshots/04-burp-request.png)
+
+### Bypass encontrado desde request de Burp
+
+![Bypass encontrado desde request de Burp](screenshots/05-burp-bypass.png)
 
 ## Nota
 
