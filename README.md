@@ -37,6 +37,10 @@ cat request.txt | bash waffler.sh -r -
 
 ## Demo
 
+### Respuesta 403 (bloqueo del WAF)
+
+![Respuesta 403 (bloqueo del WAF)](screenshots/forbidden.png)
+
 ### Request capturada en Burp
 
 ![Request capturada en Burp](screenshots/burp-request.png)
@@ -52,10 +56,6 @@ cat request.txt | bash waffler.sh -r -
 ### Bypass encontrado desde request de Burp
 
 ![Bypass encontrado desde request de Burp](screenshots/bypass-burp.png)
-
-### Respuesta 403 (bloqueo del WAF)
-
-![Respuesta 403 (bloqueo del WAF)](screenshots/forbidden.png)
 
 ## Nota
 
