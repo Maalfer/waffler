@@ -37,25 +37,25 @@ cat request.txt | bash waffler.sh -r -
 
 ## Demo
 
-### Bypass encontrado (URL)
+### Escaneo desde request de Burp
 
-![Bypass encontrado (URL)](screenshots/bypass-url.png)
+![Escaneo desde request de Burp](screenshots/scan-burp.png)
 
-### Bypass encontrado (request de Burp)
+### Bypass encontrado desde request de Burp
 
-![Bypass encontrado (request de Burp)](screenshots/bypass-burp.png)
-
-### Ayuda
-
-![Ayuda](screenshots/help.png)
+![Bypass encontrado desde request de Burp](screenshots/bypass-burp.png)
 
 ### Escaneo desde URL
 
 ![Escaneo desde URL](screenshots/scan-url.png)
 
-### Escaneo desde request de Burp
+### Bypass desde URL
 
-![Escaneo desde request de Burp](screenshots/scan-burp.png)
+![Bypass desde URL](screenshots/bypass-url.png)
+
+### Ayuda
+
+![Ayuda](screenshots/help.png)
 
 ## Nota
 
