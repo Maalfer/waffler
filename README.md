@@ -2,12 +2,6 @@
 
 Herramienta en Bash para probar bypasses de WAF a partir de una URL o una request raw de Burp.
 
-## Requisitos
-
-- `bash`
-- `curl`
-- `python3`
-
 ## Uso
 
 Con una URL:
