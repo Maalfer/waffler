@@ -37,9 +37,11 @@ cat request.txt | bash waffler.sh -r -
 
 ## Demo
 
-### Respuesta 403 (bloqueo del WAF)
+### Captura del target bloqueado (403)
 
-![Respuesta 403 (bloqueo del WAF)](screenshots/forbidden.png)
+![Captura del target bloqueado (403)](screenshots/forbidden.png)
+
+Muestra la respuesta 403 del target: sirve para identificar la petición que luego pasaremos a la herramienta.
 
 ### Request capturada en Burp
 
